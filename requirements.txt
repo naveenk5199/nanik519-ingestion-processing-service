@@ -1,0 +1,6 @@
+Flask
+google-cloud-secret-manager
+google-cloud-storage
+pg8000
+google-cloud-aiplatform
+numpy
